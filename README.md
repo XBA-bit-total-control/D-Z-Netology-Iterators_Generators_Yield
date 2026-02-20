@@ -1,0 +1,1 @@
+## Выполнение задания по теме «Iterators. Generators. Yield»
